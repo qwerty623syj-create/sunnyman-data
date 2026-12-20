@@ -1,0 +1,17 @@
+# SunnyMan676767 帖子数据 (更新于 2026-12-20 15:28 CST)
+
+账号 @SunnyMan676767,漫威片段帖。以下为公开数据快照,供分析爆款原因、文案公式与下一条选题。
+
+| 浏览 | 点赞 | 转发 | 回复 | 收藏 | 互动率 | 文案 | 链接 |
+|---|---|---|---|---|---|---|---|
+| 188315 | 1027 | 48 | 6 | 135 | 0.65% | Doctor Strange knocks Peter’s soul out of his body. 'Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134077583759446437 |
+| 8137 | 86 | 12 | 1 | 13 | 1.38% | Peter Parker beats Doctor Strange with high school geometry. Spider-Man: No Way Home (2021) | https://x.com/SunnyMan676767/status/2134063192863318054 |
+| 1724 | 59 | 6 | 1 | 9 | 4.35% | The Avengers (2012) | https://x.com/SunnyMan676767/status/2133803267176251522 |
+| 1218 | 80 | 15 | 0 | 12 | 8.78% | 24 years later, I still can’t forget this ending.  “With great power comes great responsibility.”  Spider-Man (2002)  | https://x.com/SunnyMan676767/status/2134274229852164293 |
+| 645 | 12 | 5 | 1 | 3 | 3.26% | Doctor Strange casts a spell that sends everyone back to their own universe and makes the world forget Peter Parker.  'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134500109308379282 |
+| 570 | 20 | 5 | 1 | 6 | 5.61% | Peter Parker’s final swing in Spider-Man: No Way Home (2021). | https://x.com/SunnyMan676767/status/2134523091254653340 |
+| 367 | 5 | 2 | 1 | 1 | 2.45% | Doctor Strange casts a spell to make the world forget Peter Parker is Spider-Man, but Peter’s repeated interruptions tear a rift in the multiverse. (Spider-Man: No Way Home) | https://x.com/SunnyMan676767/status/2134178028091752706 |
+| 306 | 8 | 2 | 1 | 4 | 4.9% | To save the world, Spider-Man asks Doctor Strange to make everyone forget Peter Parker. Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134474047614554179 |
+
+粉丝数(最新快照): 47
+中位浏览: 931
