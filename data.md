@@ -1,4 +1,4 @@
-# SunnyMan676767 帖子数据 (更新于 2026-12-21 17:32 CST)
+# SunnyMan676767 帖子数据 (更新于 2026-12-21 17:36 CST)
 
 账号 @SunnyMan676767,漫威片段帖。以下为公开数据快照,供分析爆款原因、文案公式与下一条选题。
 
@@ -46,3 +46,15 @@
 | 12-21 11:03 | 127249 | 5250 | 315 | 23 | 1208 | The first scene in The Super Hero Squad Show |
 | 12-21 10:02 | 9152 | 543 | 78 | 4 | 123 | Transformation sequence in Iron Man: Armored Adventures |
 | 12-21 09:04 | 2741 | 130 | 17 | 6 | 5 | The first scene in Avengers: Doomsday was my personal favorite. I wished we got more of that. |
+
+## 转帖/引用/回复 (不参与原创帖统计,共 7 条)
+
+| 类型 | 原作者 | 文案 | 链接 |
+|---|---|---|---|
+| 转帖 | @Kaliel_Serafin | Doutor Estranho no MCU:  • Fez história em Guerra Infinita; • Fundamental em Ult | https://x.com/SunnyMan676767/status/2134789651340963885 |
+| 转帖 | @Christi82724841 | Spidey controls Doc | https://x.com/SunnyMan676767/status/2134728425558405391 |
+| 转帖 | @CinemaaNow | Marvel used to be a serious institution, man 💔 | https://x.com/SunnyMan676767/status/2134666344817946631 |
+| 转帖 | @moon3ws | Being defeated by a non magic user inside your own domain should be humiliating | https://x.com/SunnyMan676767/status/2134281339293643169 |
+| 转帖 | @PARKERSFlLMS | i used to have so much hope about the mcu and where it could go with the multive | https://x.com/SunnyMan676767/status/2134693046373724551 |
+| 转帖 | @yogesh123122 | When you realize Andrew Garfield wasn't acting in this scene | https://x.com/SunnyMan676767/status/2134693213655151085 |
+| 转帖 | @WachterVerse | Seriously Endgame was too much emotional. | https://x.com/SunnyMan676767/status/2134642657381298584 |
