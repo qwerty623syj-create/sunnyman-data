@@ -1,27 +1,28 @@
-# SunnyMan676767 帖子数据 (更新于 2026-12-21 21:52 CST)
+# SunnyMan676767 帖子数据 (更新于 2026-12-21 21:56 CST)
 
 账号 @SunnyMan676767,漫威片段帖。以下为公开数据快照,供分析爆款原因、文案公式与下一条选题。
 
 | 发布时间(CST) | 浏览 | 点赞 | 转发 | 回复 | 收藏 | 互动率 | 登记后增速 | 视频时长(秒) | 文案词数 | 文案 | 链接 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 12-19 08:05 | 426590 | 1303 | 60 | 6 | 172 | 0.36% | +242206 | 51 | 13 | Doctor Strange knocks Peter’s soul out of his body. 'Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134077583759446437 |
-| 12-20 22:06 | 55309 | 524 | 21 | 1 | 90 | 1.15% | +13754 | 63 | 12 | Spider-Man takes control of Doc Ock’s arms in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134651680327414035 |
-| 12-21 03:17 | 19150 | 235 | 11 | 2 | 29 | 1.45% | +6406 | 26 | 8 | Green Goblin’s entrance in  Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134729938565771772 |
-| 12-19 07:08 | 10078 | 101 | 14 | 1 | 19 | 1.34% | +1991 | 47 | 14 | Peter Parker beats Doctor Strange with high school geometry. Spider-Man: No Way Home (2021) | https://x.com/SunnyMan676767/status/2134063192863318054 |
-| 12-20 12:04 | 6709 | 172 | 27 | 1 | 30 | 3.43% | +6087 | 90 | 24 | Doctor Strange casts a spell that sends everyone back to their own universe and makes the world forget Peter Parker.  'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134500109308379282 |
+| 12-19 08:05 | 426812 | 1303 | 60 | 6 | 172 | 0.36% | +242428 | 51 | 13 | Doctor Strange knocks Peter’s soul out of his body. 'Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134077583759446437 |
+| 12-20 22:06 | 55528 | 525 | 21 | 1 | 91 | 1.15% | +13973 | 63 | 12 | Spider-Man takes control of Doc Ock’s arms in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134651680327414035 |
+| 12-21 03:17 | 19256 | 238 | 12 | 2 | 30 | 1.46% | +6512 | 26 | 8 | Green Goblin’s entrance in  Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134729938565771772 |
+| 12-19 07:08 | 10080 | 101 | 14 | 1 | 19 | 1.34% | +1993 | 47 | 14 | Peter Parker beats Doctor Strange with high school geometry. Spider-Man: No Way Home (2021) | https://x.com/SunnyMan676767/status/2134063192863318054 |
+| 12-20 12:04 | 6772 | 173 | 27 | 1 | 31 | 3.43% | +6150 | 90 | 24 | Doctor Strange casts a spell that sends everyone back to their own universe and makes the world forget Peter Parker.  'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134500109308379282 |
 | 12-20 13:35 | 5526 | 172 | 29 | 1 | 27 | 4.14% | +5033 | 45 | 10 | Peter Parker’s final swing in Spider-Man: No Way Home (2021). | https://x.com/SunnyMan676767/status/2134523091254653340 |
-| 12-20 23:14 | 5192 | 34 | 9 | 2 | 7 | 1.0% | +636 | 27 | 13 | Tobey Maguire’s Spider-Man saves Green Goblin, only to get stabbed in the back. | https://x.com/SunnyMan676767/status/2134668848830030091 |
+| 12-20 23:14 | 5200 | 34 | 9 | 2 | 7 | 1.0% | +644 | 27 | 13 | Tobey Maguire’s Spider-Man saves Green Goblin, only to get stabbed in the back. | https://x.com/SunnyMan676767/status/2134668848830030091 |
 | 12-19 21:06 | 2088 | 141 | 32 | 1 | 18 | 9.2% | +928 | 52 | 17 | 24 years later, I still can’t forget this ending.  “With great power comes great responsibility.”  Spider-Man (2002)  | https://x.com/SunnyMan676767/status/2134274229852164293 |
 | 12-18 13:55 | 1758 | 59 | 6 | 1 | 10 | 4.32% | +34 | 10 | 3 | The Avengers (2012) | https://x.com/SunnyMan676767/status/2133803267176251522 |
-| 12-21 06:20 | 1483 | 18 | 1 | 0 | 4 | 1.55% | +482 | 50 | 8 | Hulk vs. Thanos battle in Avengers: Infinity War | https://x.com/SunnyMan676767/status/2134775894359277971 |
+| 12-21 06:20 | 1490 | 18 | 1 | 0 | 4 | 1.54% | +489 | 50 | 8 | Hulk vs. Thanos battle in Avengers: Infinity War | https://x.com/SunnyMan676767/status/2134775894359277971 |
+| 12-21 07:30 | 1180 | 21 | 7 | 0 | 6 | 2.88% | +452 | 51 | 7 | Nothing beats Thor’s entrance in Infinity War. | https://x.com/SunnyMan676767/status/2134793702103224796 |
 | 12-20 10:20 | 1177 | 27 | 4 | 1 | 7 | 3.31% | +887 | 139 | 18 | To save the world, Spider-Man asks Doctor Strange to make everyone forget Peter Parker. Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134474047614554179 |
-| 12-21 07:30 | 1143 | 21 | 7 | 0 | 6 | 2.97% | +415 | 51 | 7 | Nothing beats Thor’s entrance in Infinity War. | https://x.com/SunnyMan676767/status/2134793702103224796 |
-| 12-21 01:23 | 1121 | 19 | 3 | 0 | 8 | 2.68% | +106 | 34 | 9 | Andrew’s Spider-Man saves MJ in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134701136175415304 |
-| 12-21 04:46 | 960 | 30 | 5 | 1 | 5 | 4.27% | +72 | 72 | 9 | Spider-Man vs. Green Goblin  in Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134752417065656485 |
+| 12-21 01:23 | 1126 | 19 | 3 | 0 | 8 | 2.66% | +111 | 34 | 9 | Andrew’s Spider-Man saves MJ in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134701136175415304 |
+| 12-21 04:46 | 961 | 30 | 5 | 1 | 5 | 4.27% | +73 | 72 | 9 | Spider-Man vs. Green Goblin  in Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134752417065656485 |
 | 12-19 14:44 | 467 | 5 | 2 | 1 | 2 | 2.14% | +101 | 112 | 28 | Doctor Strange casts a spell to make the world forget Peter Parker is Spider-Man, but Peter’s repeated interruptions tear a rift in the multiverse. (Spider-Man: No Way Home) | https://x.com/SunnyMan676767/status/2134178028091752706 |
+| 12-21 20:58 | 174 | 4 | 1 | 0 | 2 | 4.02% | +0 | 15 | 8 | The funniest scene in Spider-Man: No Way Home.🤪 | https://x.com/SunnyMan676767/status/2134996819872710857 |
 
 粉丝数(最新快照): 67
-中位浏览: 2088
+中位浏览: 1923
 
 ## 粉丝增长与归因估算
 公开数据没有单帖带来的粉丝数,下表按快照区间估算:某区间涨粉时,同期浏览增长最多的帖大概率是主要来源。仅供参考,精确值以 X 后台单帖分析为准。
@@ -32,7 +33,7 @@
 | 12-21 09:59 → 12-21 16:46 | 58 → 63 (+5) | Doctor Strange knocks Peter’s soul out of his +10950 (76%); Doctor Strange casts a spell that sends every +2292 (16%); Peter Parker’s final swing in Spider-Man: No  +826 (6%) |
 | 12-21 16:46 → 12-21 21:06 | 63 → 65 (+2) | Spider-Man takes control of Doc Ock’s arms in +11777 (42%); Doctor Strange knocks Peter’s soul out of his +7567 (27%); Green Goblin’s entrance in  Spider-Man: No Wa +5288 (19%) |
 | 12-21 21:06 → 12-21 21:21 | 65 → 66 (+1) | Spider-Man takes control of Doc Ock’s arms in +604 (34%); Doctor Strange knocks Peter’s soul out of his +569 (32%); Green Goblin’s entrance in  Spider-Man: No Wa +380 (21%) |
-| 12-21 21:21 → 12-21 21:51 | 66 → 67 (+1) | Spider-Man takes control of Doc Ock’s arms in +1373 (37%); Doctor Strange knocks Peter’s soul out of his +1042 (28%); Green Goblin’s entrance in  Spider-Man: No Wa +738 (20%) |
+| 12-21 21:21 → 12-21 21:56 | 66 → 67 (+1) | Spider-Man takes control of Doc Ock’s arms in +1592 (36%); Doctor Strange knocks Peter’s soul out of his +1264 (29%); Green Goblin’s entrance in  Spider-Man: No Wa +844 (19%) |
 
 ## 对标账号 @BlazeBinges 最新帖 (抓取于 2026-12-21 17:32 CST,粉丝约 7.7 万)
 
