@@ -1,19 +1,19 @@
-# SunnyMan676767 帖子数据 (更新于 2026-12-23 04:22 CST)
+# SunnyMan676767 帖子数据 (更新于 2026-12-23 04:37 CST)
 
 账号 @SunnyMan676767,漫威片段帖。以下为公开数据快照,供分析爆款原因、文案公式与下一条选题。
 
 | 发布时间(CST) | 浏览 | 点赞 | 转发 | 回复 | 收藏 | 互动率 | 登记后增速 | 视频时长(秒) | 文案词数 | 文案 | 链接 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 12-19 08:05 | 481650 | 1421 | 63 | 6 | 184 | 0.35% | +297266 | 51 | 13 | Doctor Strange knocks Peter’s soul out of his body. 'Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134077583759446437 |
-| 12-20 22:06 | 94440 | 911 | 35 | 1 | 146 | 1.16% | +52885 | 63 | 12 | Spider-Man takes control of Doc Ock’s arms in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134651680327414035 |
-| 12-21 03:17 | 29756 | 346 | 16 | 3 | 42 | 1.37% | +17012 | 26 | 8 | Green Goblin’s entrance in  Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134729938565771772 |
-| 12-20 12:04 | 16219 | 290 | 36 | 1 | 49 | 2.32% | +15597 | 90 | 24 | Doctor Strange casts a spell that sends everyone back to their own universe and makes the world forget Peter Parker.  'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134500109308379282 |
-| 12-19 07:08 | 12645 | 121 | 19 | 1 | 25 | 1.31% | +4558 | 47 | 14 | Peter Parker beats Doctor Strange with high school geometry. Spider-Man: No Way Home (2021) | https://x.com/SunnyMan676767/status/2134063192863318054 |
-| 12-20 23:14 | 6228 | 54 | 10 | 2 | 15 | 1.3% | +1672 | 27 | 13 | Tobey Maguire’s Spider-Man saves Green Goblin, only to get stabbed in the back. | https://x.com/SunnyMan676767/status/2134668848830030091 |
-| 12-20 13:35 | 5678 | 178 | 29 | 1 | 27 | 4.14% | +5185 | 45 | 10 | Peter Parker’s final swing in Spider-Man: No Way Home (2021). | https://x.com/SunnyMan676767/status/2134523091254653340 |
+| 12-19 08:05 | 482317 | 1422 | 63 | 6 | 184 | 0.35% | +297933 | 51 | 13 | Doctor Strange knocks Peter’s soul out of his body. 'Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134077583759446437 |
+| 12-20 22:06 | 94777 | 914 | 35 | 1 | 147 | 1.16% | +53222 | 63 | 12 | Spider-Man takes control of Doc Ock’s arms in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134651680327414035 |
+| 12-21 03:17 | 29779 | 346 | 16 | 3 | 42 | 1.37% | +17035 | 26 | 8 | Green Goblin’s entrance in  Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134729938565771772 |
+| 12-20 12:04 | 16287 | 291 | 36 | 1 | 50 | 2.32% | +15665 | 90 | 24 | Doctor Strange casts a spell that sends everyone back to their own universe and makes the world forget Peter Parker.  'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134500109308379282 |
+| 12-19 07:08 | 12687 | 121 | 19 | 1 | 25 | 1.31% | +4600 | 47 | 14 | Peter Parker beats Doctor Strange with high school geometry. Spider-Man: No Way Home (2021) | https://x.com/SunnyMan676767/status/2134063192863318054 |
+| 12-20 23:14 | 6235 | 54 | 10 | 2 | 15 | 1.3% | +1679 | 27 | 13 | Tobey Maguire’s Spider-Man saves Green Goblin, only to get stabbed in the back. | https://x.com/SunnyMan676767/status/2134668848830030091 |
+| 12-20 13:35 | 5679 | 178 | 29 | 1 | 27 | 4.14% | +5186 | 45 | 10 | Peter Parker’s final swing in Spider-Man: No Way Home (2021). | https://x.com/SunnyMan676767/status/2134523091254653340 |
 | 12-21 06:20 | 4803 | 36 | 4 | 0 | 8 | 1.0% | +3802 | 50 | 8 | Hulk vs. Thanos battle in Avengers: Infinity War | https://x.com/SunnyMan676767/status/2134775894359277971 |
 | 12-21 07:30 | 4696 | 38 | 9 | 1 | 8 | 1.19% | +3968 | 51 | 7 | Nothing beats Thor’s entrance in Infinity War. | https://x.com/SunnyMan676767/status/2134793702103224796 |
-| 12-22 00:06 | 3988 | 44 | 5 | 1 | 9 | 1.48% | +2814 | 31 | 9 | Spider-Man vs. Doctor Strange in Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2135044371288621062 |
+| 12-22 00:06 | 3990 | 44 | 5 | 1 | 9 | 1.48% | +2816 | 31 | 9 | Spider-Man vs. Doctor Strange in Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2135044371288621062 |
 | 12-19 21:06 | 2143 | 142 | 32 | 1 | 19 | 9.05% | +983 | 52 | 17 | 24 years later, I still can’t forget this ending.  “With great power comes great responsibility.”  Spider-Man (2002)  | https://x.com/SunnyMan676767/status/2134274229852164293 |
 | 12-18 13:55 | 1792 | 60 | 6 | 1 | 10 | 4.3% | +68 | 10 | 3 | The Avengers (2012) | https://x.com/SunnyMan676767/status/2133803267176251522 |
 | 12-21 22:41 | 1617 | 42 | 4 | 1 | 7 | 3.34% | +1177 | 32 | 10 | Spider-Man falls into the Mirror Dimension Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2135022898192715815 |
@@ -24,8 +24,8 @@
 | 12-22 05:16 | 745 | 16 | 4 | 1 | 9 | 4.03% | +398 | 51 | 10 | Spider-Man and Sandman vs. Electro in Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2135122170464596018 |
 | 12-19 14:44 | 490 | 5 | 2 | 1 | 2 | 2.04% | +124 | 112 | 28 | Doctor Strange casts a spell to make the world forget Peter Parker is Spider-Man, but Peter’s repeated interruptions tear a rift in the multiverse. (Spider-Man: No Way Home) | https://x.com/SunnyMan676767/status/2134178028091752706 |
 
-粉丝数(最新快照): 82
-中位浏览: 3988
+粉丝数(最新快照): 83
+中位浏览: 3990
 
 ## 粉丝增长与归因估算
 公开数据没有单帖带来的粉丝数,下表按快照区间估算:某区间涨粉时,同期浏览增长最多的帖大概率是主要来源。仅供参考,精确值以 X 后台单帖分析为准。
@@ -54,6 +54,7 @@
 | 12-22 22:51 → 12-23 00:36 | 81 → 82 (+1) | Doctor Strange knocks Peter’s soul out of his +4313 (55%); Spider-Man takes control of Doc Ock’s arms in +2029 (26%); Doctor Strange casts a spell that sends every +699 (9%) |
 | 12-23 00:36 → 12-23 03:36 | 82 → 81 (-1) | Doctor Strange knocks Peter’s soul out of his +8315 (59%); Spider-Man takes control of Doc Ock’s arms in +3918 (28%); Doctor Strange casts a spell that sends every +679 (5%) |
 | 12-23 03:36 → 12-23 04:21 | 81 → 82 (+1) | Doctor Strange knocks Peter’s soul out of his +1937 (61%); Spider-Man takes control of Doc Ock’s arms in +920 (29%); Doctor Strange casts a spell that sends every +130 (4%) |
+| 12-23 04:21 → 12-23 04:36 | 82 → 83 (+1) | Doctor Strange knocks Peter’s soul out of his +667 (58%); Spider-Man takes control of Doc Ock’s arms in +337 (29%); Doctor Strange casts a spell that sends every +68 (6%) |
 
 ## 对标账号 @BlazeBinges 最新帖 (抓取于 2026-12-22 10:00 CST,粉丝约 7.7 万)
 
