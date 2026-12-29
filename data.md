@@ -1,29 +1,29 @@
-# SunnyMan676767 帖子数据 (更新于 2026-12-29 12:52 CST)
+# SunnyMan676767 帖子数据 (更新于 2026-12-29 13:07 CST)
 
 账号 @SunnyMan676767,漫威片段帖。以下为公开数据快照,供分析爆款原因、文案公式与下一条选题。
 
 | 发布时间(CST) | 浏览 | 点赞 | 转发 | 回复 | 收藏 | 互动率 | 登记后增速 | 视频时长(秒) | 文案词数 | 文案 | 链接 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 12-19 08:05 | 651061 | 1511 | 66 | 7 | 196 | 0.27% | +466677 | 51 | 13 | Doctor Strange knocks Peter’s soul out of his body. 'Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134077583759446437 |
-| 12-20 22:06 | 234098 | 2606 | 85 | 4 | 418 | 1.33% | +192543 | 63 | 12 | Spider-Man takes control of Doc Ock’s arms in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134651680327414035 |
-| 12-24 01:01 | 73274 | 1004 | 76 | 1 | 195 | 1.74% | +72993 | 84 | 9 | The Ancient One vs. Kaecilius in Doctor Strange (2016). | https://x.com/SunnyMan676767/status/2135782955645796451 |
-| 12-25 01:50 | 66977 | 1069 | 61 | 2 | 168 | 1.94% | +66783 | 142 | 12 | Doctor Strange turns back time in Hong Kong in Doctor Strange (2016). | https://x.com/SunnyMan676767/status/2136157649138004057 |
-| 12-21 03:17 | 52417 | 406 | 14 | 3 | 52 | 0.91% | +39673 | 26 | 8 | Green Goblin’s entrance in  Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134729938565771772 |
-| 12-23 10:27 | 31766 | 891 | 27 | 0 | 68 | 3.1% | +27734 | 26 | 12 | Hulk says "Thanos is coming" in the opening of Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2135562788093526490 |
-| 12-20 12:04 | 27282 | 378 | 42 | 1 | 69 | 1.8% | +26660 | 90 | 24 | Doctor Strange casts a spell that sends everyone back to their own universe and makes the world forget Peter Parker.  'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134500109308379282 |
-| 12-26 10:36 | 20002 | 163 | 13 | 2 | 39 | 1.08% | +19975 | 60 | 18 | Harry Osborn once wanted Peter Parker dead, but in the end, he gave his life to save him.  | https://x.com/SunnyMan676767/status/2136652216882901493 |
-| 12-24 06:41 | 18808 | 431 | 36 | 3 | 93 | 2.99% | +18515 | 144 | 8 | The Mirror Dimension chase in Doctor Strange (2016). | https://x.com/SunnyMan676767/status/2135868328573071516 |
+| 12-19 08:05 | 651072 | 1511 | 66 | 7 | 196 | 0.27% | +466688 | 51 | 13 | Doctor Strange knocks Peter’s soul out of his body. 'Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134077583759446437 |
+| 12-20 22:06 | 234104 | 2606 | 85 | 4 | 418 | 1.33% | +192549 | 63 | 12 | Spider-Man takes control of Doc Ock’s arms in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134651680327414035 |
+| 12-24 01:01 | 73310 | 1003 | 76 | 1 | 195 | 1.74% | +73029 | 84 | 9 | The Ancient One vs. Kaecilius in Doctor Strange (2016). | https://x.com/SunnyMan676767/status/2135782955645796451 |
+| 12-25 01:50 | 67069 | 1069 | 61 | 2 | 168 | 1.94% | +66875 | 142 | 12 | Doctor Strange turns back time in Hong Kong in Doctor Strange (2016). | https://x.com/SunnyMan676767/status/2136157649138004057 |
+| 12-21 03:17 | 52418 | 406 | 14 | 3 | 52 | 0.91% | +39674 | 26 | 8 | Green Goblin’s entrance in  Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134729938565771772 |
+| 12-23 10:27 | 31775 | 892 | 27 | 0 | 68 | 3.11% | +27743 | 26 | 12 | Hulk says "Thanos is coming" in the opening of Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2135562788093526490 |
+| 12-20 12:04 | 27283 | 378 | 42 | 1 | 69 | 1.8% | +26661 | 90 | 24 | Doctor Strange casts a spell that sends everyone back to their own universe and makes the world forget Peter Parker.  'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134500109308379282 |
+| 12-26 10:36 | 20060 | 163 | 13 | 2 | 39 | 1.08% | +20033 | 60 | 18 | Harry Osborn once wanted Peter Parker dead, but in the end, he gave his life to save him.  | https://x.com/SunnyMan676767/status/2136652216882901493 |
+| 12-24 06:41 | 18823 | 432 | 36 | 3 | 93 | 3.0% | +18530 | 144 | 8 | The Mirror Dimension chase in Doctor Strange (2016). | https://x.com/SunnyMan676767/status/2135868328573071516 |
 | 12-19 07:08 | 17766 | 166 | 24 | 1 | 38 | 1.29% | +9679 | 47 | 14 | Peter Parker beats Doctor Strange with high school geometry. Spider-Man: No Way Home (2021) | https://x.com/SunnyMan676767/status/2134063192863318054 |
 | 12-20 23:14 | 13351 | 119 | 13 | 3 | 24 | 1.19% | +8795 | 27 | 13 | Tobey Maguire’s Spider-Man saves Green Goblin, only to get stabbed in the back. | https://x.com/SunnyMan676767/status/2134668848830030091 |
-| 12-27 06:03 | 11074 | 109 | 14 | 0 | 35 | 1.43% | +9855 | 144 | 16 | Kang explains why he’s on a whole different level from the rest of the MCU villains. | https://x.com/SunnyMan676767/status/2136945911863611680 |
-| 12-20 13:35 | 8868 | 183 | 31 | 1 | 32 | 2.79% | +8375 | 45 | 10 | Peter Parker’s final swing in Spider-Man: No Way Home (2021). | https://x.com/SunnyMan676767/status/2134523091254653340 |
+| 12-27 06:03 | 11078 | 109 | 14 | 0 | 35 | 1.43% | +9859 | 144 | 16 | Kang explains why he’s on a whole different level from the rest of the MCU villains. | https://x.com/SunnyMan676767/status/2136945911863611680 |
+| 12-20 13:35 | 8869 | 183 | 31 | 1 | 32 | 2.78% | +8376 | 45 | 10 | Peter Parker’s final swing in Spider-Man: No Way Home (2021). | https://x.com/SunnyMan676767/status/2134523091254653340 |
 | 12-23 00:08 | 7434 | 111 | 8 | 2 | 13 | 1.8% | +4431 | 26 | 8 | Spider-Man saves Iron Man in Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2135407188483133778 |
 | 12-23 11:30 | 5250 | 305 | 16 | 1 | 21 | 6.53% | +4036 | 6 | 11 | Doctor Strange ruins Tony and Pepper's moment in Avengers: Infinity War🤣 | https://x.com/SunnyMan676767/status/2135578648207847487 |
 | 12-21 06:20 | 5161 | 39 | 4 | 0 | 8 | 0.99% | +4160 | 50 | 8 | Hulk vs. Thanos battle in Avengers: Infinity War | https://x.com/SunnyMan676767/status/2134775894359277971 |
 | 12-21 07:30 | 4998 | 40 | 9 | 1 | 9 | 1.18% | +4270 | 51 | 7 | Nothing beats Thor’s entrance in Infinity War. | https://x.com/SunnyMan676767/status/2134793702103224796 |
 | 12-22 00:06 | 4224 | 45 | 5 | 1 | 9 | 1.42% | +3050 | 31 | 9 | Spider-Man vs. Doctor Strange in Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2135044371288621062 |
-| 12-24 00:16 | 3985 | 219 | 58 | 0 | 18 | 7.4% | +3919 | 5 | 12 | Doctor Strange wears the cloak for the first time in the MCU. | https://x.com/SunnyMan676767/status/2135771613643837564 |
-| 12-24 09:24 | 2302 | 62 | 13 | 0 | 4 | 3.43% | +1432 | 9 | 7 | "Dormammu,I've come to bargain."  Doctor Strange (2016) | https://x.com/SunnyMan676767/status/2135909333154369651 |
+| 12-24 00:16 | 3986 | 219 | 58 | 0 | 18 | 7.4% | +3920 | 5 | 12 | Doctor Strange wears the cloak for the first time in the MCU. | https://x.com/SunnyMan676767/status/2135771613643837564 |
+| 12-24 09:24 | 2303 | 62 | 13 | 0 | 4 | 3.43% | +1433 | 9 | 7 | "Dormammu,I've come to bargain."  Doctor Strange (2016) | https://x.com/SunnyMan676767/status/2135909333154369651 |
 | 12-19 21:06 | 2301 | 144 | 32 | 1 | 19 | 8.52% | +1141 | 52 | 17 | 24 years later, I still can’t forget this ending.  “With great power comes great responsibility.”  Spider-Man (2002)  | https://x.com/SunnyMan676767/status/2134274229852164293 |
 | 12-21 04:46 | 1890 | 62 | 7 | 1 | 9 | 4.18% | +1002 | 72 | 9 | Spider-Man vs. Green Goblin  in Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134752417065656485 |
 | 12-18 13:55 | 1852 | 60 | 6 | 1 | 11 | 4.21% | +128 | 10 | 3 | The Avengers (2012) | https://x.com/SunnyMan676767/status/2133803267176251522 |
@@ -31,7 +31,7 @@
 | 12-21 20:58 | 1780 | 27 | 4 | 1 | 8 | 2.25% | +1606 | 15 | 8 | The funniest scene in Spider-Man: No Way Home.🤪 | https://x.com/SunnyMan676767/status/2134996819872710857 |
 | 12-21 01:23 | 1445 | 28 | 3 | 0 | 6 | 2.56% | +430 | 34 | 9 | Andrew’s Spider-Man saves MJ in 'Spider-Man: No Way Home' | https://x.com/SunnyMan676767/status/2134701136175415304 |
 | 12-20 10:20 | 1340 | 29 | 4 | 1 | 8 | 3.13% | +1050 | 139 | 18 | To save the world, Spider-Man asks Doctor Strange to make everyone forget Peter Parker. Spider-Man: No Way Home | https://x.com/SunnyMan676767/status/2134474047614554179 |
-| 12-24 04:04 | 1308 | 39 | 5 | 0 | 6 | 3.82% | +908 | 15 | 5 | Doctor Strange's first fighting lesson. | https://x.com/SunnyMan676767/status/2135829015294538009 |
+| 12-24 04:04 | 1309 | 39 | 5 | 0 | 6 | 3.82% | +909 | 15 | 5 | Doctor Strange's first fighting lesson. | https://x.com/SunnyMan676767/status/2135829015294538009 |
 | 12-26 09:36 | 1225 | 39 | 6 | 0 | 4 | 4.0% | +740 | 17 | 7 | Hands down the best Spider-Man scene ever.   | https://x.com/SunnyMan676767/status/2136637117258227877 |
 | 12-26 13:00 | 1015 | 8 | 3 | 1 | 2 | 1.38% | +1006 | 24 | 14 | Now THAT’S the God of Thunder! He doesn’t rely on his hammer anymore. ⚡    | https://x.com/SunnyMan676767/status/2136688455530762574 |
 | 12-24 13:00 | 938 | 16 | 1 | 1 | 3 | 2.24% | +345 | 11 | 10 | Tony officially makes Spider-Man an Avenger  in Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2135963683335315576 |
@@ -39,14 +39,14 @@
 | 12-23 09:27 | 887 | 12 | 5 | 0 | 5 | 2.48% | +380 | 144 | 7 | Thanos kills Loki in Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2135547842668474834 |
 | 12-27 02:01 | 876 | 11 | 3 | 1 | 6 | 2.4% | +609 | 142 | 16 | Kang can conquer entire timelines, so why is he throwing hands with Ant-Man?  AND HE LOST  | https://x.com/SunnyMan676767/status/2136885242074210340 |
 | 12-23 01:01 | 844 | 3 | 1 | 0 | 1 | 0.59% | +460 | 10 | 11 | Doctor Strange and Wong vs. Ebony Maw in Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2135420350275985447 |
-| 12-26 01:17 | 665 | 35 | 8 | 1 | 3 | 7.07% | +400 | 9 | 3 | Merry Christmas, world!🎄 | https://x.com/SunnyMan676767/status/2136511748014563590 |
+| 12-26 01:17 | 667 | 35 | 8 | 1 | 3 | 7.05% | +402 | 9 | 3 | Merry Christmas, world!🎄 | https://x.com/SunnyMan676767/status/2136511748014563590 |
 | 12-23 23:09 | 631 | 32 | 8 | 0 | 4 | 6.97% | +481 | 22 | 11 | Doctor Strange really loves studying. He stole all those books. 😆 | https://x.com/SunnyMan676767/status/2135754748196507905 |
 | 12-24 08:08 | 549 | 7 | 1 | 0 | 1 | 1.64% | +540 | 17 | 14 | The Ancient One knocks Doctor Strange's soul out of his body in Doctor Strange. | https://x.com/SunnyMan676767/status/2135890365219782756 |
 | 12-27 02:36 | 549 | 1 | 1 | 0 | 1 | 0.55% | +253 | 31 | 8 | This is the REAL ending of Avengers: Endgame.  | https://x.com/SunnyMan676767/status/2136893838795125229 |
 | 12-19 14:44 | 540 | 6 | 2 | 1 | 2 | 2.04% | +174 | 112 | 28 | Doctor Strange casts a spell to make the world forget Peter Parker is Spider-Man, but Peter’s repeated interruptions tear a rift in the multiverse. (Spider-Man: No Way Home) | https://x.com/SunnyMan676767/status/2134178028091752706 |
 | 12-26 08:07 | 510 | 2 | None | 0 | 0 | 0.39% | +507 | 35 | 10 | The origin of the Infinity Stones in Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2136614774851174871 |
 | 12-27 08:04 | 385 | 1 | 1 | 0 | 1 | 0.78% | +166 | 23 | 13 | I don’t think anything will ever top the opening scene of Avengers: Doomsday. | https://x.com/SunnyMan676767/status/2136976559311659509 |
-| 12-23 12:31 | 346 | 5 | 1 | 1 | 1 | 2.31% | +259 | 30 | 8 | Iron Man's nanotech transformation in Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2135593994101125254 |
+| 12-23 12:31 | 347 | 5 | 1 | 1 | 1 | 2.31% | +260 | 30 | 8 | Iron Man's nanotech transformation in Avengers: Infinity War. | https://x.com/SunnyMan676767/status/2135593994101125254 |
 | 12-24 02:08 | 338 | 6 | 2 | 0 | 2 | 2.96% | +256 | 11 | 13 | Doctor Strange uses the Time Stone for the first time in the MCU. | https://x.com/SunnyMan676767/status/2135799750972809275 |
 | 12-23 12:55 | 238 | 6 | 3 | 0 | 1 | 4.2% | +102 | 7 | 3 | The OG Avengers!!! | https://x.com/SunnyMan676767/status/2135600240044757058 |
 | 12-24 12:00 | 223 | 4 | 4 | 0 | 2 | 4.48% | +116 | 48 | 7 | Captain America's coolest entrance in the MCU | https://x.com/SunnyMan676767/status/2135948589469925711 |
@@ -193,7 +193,7 @@
 | 12-29 08:36 → 12-29 09:36 | 195 → 196 (+1) | Doctor Strange turns back time in Hong Kong i +209 (31%); The Mirror Dimension chase in Doctor Strange  +171 (25%); Harry Osborn once wanted Peter Parker dead, b +115 (17%) |
 | 12-29 09:36 → 12-29 09:50 | 196 → 197 (+1) | Doctor Strange turns back time in Hong Kong i +67 (39%); The Mirror Dimension chase in Doctor Strange  +38 (22%); The Ancient One vs. Kaecilius in Doctor Stran +27 (16%) |
 | 12-29 09:50 → 12-29 09:59 | 197 → 198 (+1) | Doctor Strange turns back time in Hong Kong i +55 (50%); The Mirror Dimension chase in Doctor Strange  +26 (23%); Harry Osborn once wanted Peter Parker dead, b +13 (12%) |
-| 12-29 09:59 → 12-29 12:51 | 198 → 199 (+1) | Doctor Strange turns back time in Hong Kong i +922 (36%); The Ancient One vs. Kaecilius in Doctor Stran +402 (16%); Harry Osborn once wanted Peter Parker dead, b +396 (16%) |
+| 12-29 09:59 → 12-29 13:06 | 198 → 199 (+1) | Doctor Strange turns back time in Hong Kong i +1014 (36%); Harry Osborn once wanted Peter Parker dead, b +454 (16%); The Ancient One vs. Kaecilius in Doctor Stran +438 (16%) |
 
 ## 对标账号 @BlazeBinges 最新帖 (抓取于 2026-12-29 08:52 CST,粉丝约 7.7 万)
 
